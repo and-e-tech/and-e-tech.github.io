@@ -7,6 +7,6 @@ published: true
 
 This is the third in a series of workshops I run on React JS.
 
-[Slide deck](/workshop-react-3-errors-and-debugging)
+[Slide deck](/workshop-react-3-errors-and-debugging/)
 
-[Follow along code](https://github.com/Themitchell/workshop-react-3-errors-and-debugging-project-files)
+[Follow along code](https://github.com/and-e-tech/workshop-react-3-errors-and-debugging-project-files)

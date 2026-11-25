@@ -7,4 +7,4 @@ published: true
 
 This is a workshop introducing some of the new features in ECMAScript 6 and up
 
-[Slide deck](/workshop-javascript-1-to-es6-and-beyond)
+[Slide deck](/workshop-javascript-1-to-es6-and-beyond/)
